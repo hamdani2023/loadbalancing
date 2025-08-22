@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="src" path="source"/>
+	<classpathentry kind="src" path="test"/>
+	<classpathentry kind="src" path="resources"/>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="lib" path="jars/gridsim.jar"/>
+	<classpathentry kind="lib" path="jars/simjava2.jar"/>
+	<classpathentry kind="lib" path="jars/iText-2.1.5.jar"/>
+	<classpathentry kind="lib" path="jars/jFuzzyLogic_v3.0.jar"/>
+	<classpathentry kind="lib" path="D:/JAVA Doctorat/DPLoadBal/jars/CloudSimFive.jar"/>
+	<classpathentry kind="lib" path="D:/JAVA Doctorat/DPLoadBal/jars/colt.jar"/>
+	<classpathentry kind="lib" path="D:/JAVA Doctorat/DPLoadBal/jars/concurrent.jar"/>
+	<classpathentry kind="lib" path="D:/JAVA Doctorat/DPLoadBal/jars/jfreechart-1.0.13/lib/gnujaxp.jar"/>
+	<classpathentry kind="lib" path="D:/JAVA Doctorat/DPLoadBal/jars/jfreechart-1.0.13/lib/iText-2.1.5.jar"/>
+	<classpathentry kind="lib" path="D:/JAVA Doctorat/DPLoadBal/jars/jfreechart-1.0.13/lib/jcommon-1.0.16.jar"/>
+	<classpathentry kind="lib" path="D:/JAVA Doctorat/DPLoadBal/jars/jfreechart-1.0.13/lib/jfreechart-1.0.13.jar"/>
+	<classpathentry kind="lib" path="D:/JAVA Doctorat/DPLoadBal/jars/jfreechart-1.0.13/lib/jfreechart-1.0.13-experimental.jar"/>
+	<classpathentry kind="lib" path="D:/JAVA Doctorat/DPLoadBal/jars/jfreechart-1.0.13/lib/jfreechart-1.0.13-swt.jar"/>
+	<classpathentry kind="lib" path="D:/JAVA Doctorat/DPLoadBal/jars/jfreechart-1.0.13/lib/junit.jar"/>
+	<classpathentry kind="lib" path="D:/JAVA Doctorat/DPLoadBal/jars/jfreechart-1.0.13/lib/servlet.jar"/>
+	<classpathentry kind="lib" path="D:/JAVA Doctorat/DPLoadBal/jars/jfreechart-1.0.13/lib/swtgraphics2d.jar"/>
+	<classpathentry kind="lib" path="D:/JAVA Doctorat/DPLoadBal/jars/weka.jar"/>
+	<classpathentry kind="output" path="classes"/>
+</classpath>

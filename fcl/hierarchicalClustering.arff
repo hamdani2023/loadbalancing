@@ -1,0 +1,10 @@
+ @relation  weight 
+ @Attribute A  numeric
+  @attribute  B numeric
+   @attribute  C numeric
+ @data %hamdani 
+  
+1.0, 0.0, 1.0
+0.5, 0.0, 1.0 
+0.0, 1.0, 0.0
+ 0.0, 1.0, 0.3 

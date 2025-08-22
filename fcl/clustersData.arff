@@ -1,0 +1,7 @@
+ @relation 'weight 
+ @Attribute weight  numeric
+  @attribute  vmId String
+ @data %hamdani 
+  
+82.90,0
+56.00,1

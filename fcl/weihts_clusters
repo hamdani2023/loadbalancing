@@ -1,0 +1,6 @@
+ @relation 'weight 
+ @Attribute weight  numeric
+  @attribute  vmId String
+ @data  
+  
+10.10,0

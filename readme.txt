@@ -1,11 +1,6 @@
-To run the application do the following:
+articles related to this code : 
 
-In Windows
-----------
+https://scholar.google.com/citations?user=6Nm-5OQAAAAJ&hl=fr
 
-Run the run.bat file
+https://www.researchgate.net/profile/Mostefa-Hamdani
 
-In other OS
------------
-
-java -cp jars/simjava2.jar;jars/gridsim.jar;jars/iText-2.1.5.jar;classes;. cloudsim.ext.gui.GuiMain
